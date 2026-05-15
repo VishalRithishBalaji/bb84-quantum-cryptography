@@ -1,0 +1,4 @@
+N = 100
+RUNS = 300
+P_NOISE = 0.1
+THRESHOLD = 0.12
